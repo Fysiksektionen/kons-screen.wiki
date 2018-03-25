@@ -1,5 +1,60 @@
-Welcome to the kons-screen wiki!
+Welcome to the kons-screen wiki! Follow this link to view the [[Konsulatets skärm|instructions]] in Swedish.
 
-The [[The screen in Konsulatet|instructions]] in English.
+This code is developed by F.dev to run the screen in Konsulatet.
+It's written to be implemented on a Raspberry pi with back-end support from our server.
+If you have any questions please feel free to contact our administrator at [mailto:webmaster@f.kth.se]
 
-The [[Konsulatets skärm|instructions]] in Swedish.
+==Installation==
+The installation guide is written for you who runs a linux based operating system.
+
+===Install with <code>setup.sh</code>===
+To install the code extract the files somewhere, that directory is onwards called <code>your-path</code>.
+Open the terminal and navigate to <code>~/your-path/kons-screen/</code> and run:
+<source lang="shell">
+    ./setup.sh
+</source>
+Follow the instructions given in the terminal if the installation wasn't successful.
+===Manual installation===
+Code that will be executed in the terminal will be written as:
+<source lang="shell">*EXECUTABLE-CODE*</source>
+Following instructions assume that you are running <code>python3.4+</code>.
+
+Check your python version with:
+<source lang="shell">python --version</code></source>
+Sometimes you find <code>python3</code> by:
+<source lang="shell">python3</source>
+
+====Frontend====
+If you don't have <code>nodejs</code> or <code>npm</code> run the following:
+<source lang="shell">sudo apt-get install nodejs
+sudo apt-get install npm</source>
+
+Navigate to <code>~/your-path/kons-screen/frontend/</code> and execute:
+<source lang="shell">npm install</source>
+====Backend====
+To install all dependencies for back-end, <code>app.py</code>, run:
+<source lang="shell">    pip3 install -r requirements.txt</source>
+
+If the command <code>pip3</code> isn't recognised run the same code but with <code>pip</code> instead.
+If that doesn't work you need to install <code>pip</code> with:
+<source lang="shell">    sudo apt-get install python-pip</source>
+
+or
+<source lang="shell">sudo apt-get install python3-pip</source>
+
+==Usage==
+===Frontend===
+To preview <code>index.html</code> you need to navigate to <code>~/your-path/kons-screen/frontend/</code> and run:
+<source lang="shell">npm start</source>
+This will host the app at <code>localhost:3000</code>.
+To render data you will need to start the back-end, <code>app.py</code> according to the instructions bellow.
+
+===Backend, <code>app.py</code>===
+The back-end applications default is to run on a local database. <code>app.py</code> has two options:<code>--remotedb</code> and <code>--debug</code>.
+
+* To connect to the remote database at [[https://f.kth.se]] instead of your local one you add <code>--remotedb</code>
+
+* The debug version <code>--debug</code>, allows you to render small changes without restarting <code>app.py</code>
+
+Example: 
+<source lang="shell">python app.py --debug --remotedb</source>
