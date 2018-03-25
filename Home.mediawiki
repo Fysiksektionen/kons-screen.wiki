@@ -1,0 +1,5 @@
+Welcome to the kons-screen wiki!
+
+The [[The screen in Konsulatet|instructions]] in English.
+
+The [[Konsulatets skärm|instructions]] in Swedish.
