@@ -41,7 +41,7 @@ eller
 ==Användning==
 
 ===Frontend===
-För att förhandsgranska <code>index.html</code> så måste du först gå till <code>frontend/</code> och köra:
+För att förhandsgranska <code>index.html</code> så måste du först gå till <code>~/your-path/kons-screen/frontend/</code> och köra:
 <source lang="shell">npm start</source>
 Efter detta så serveras appen på <code>localhost:3000</code>. För att data ska fyllas i så måste du köra<code>app.py</code> enligt instruktionerna nedan.
 
