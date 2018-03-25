@@ -1,6 +1,6 @@
 Detta är kod som utvecklats av F.dev för att styra skärmen som hänger i konsulatet.
 Koden är skriven för att användas på en Raspberry Pi-en med stöd från servern som hemsidan ligger på för att uppdatera data.
-Om du har några frågor eller funderingar så är det bara att skicka ett mejl till [[webmaster@f.kth.se]].
+Om du har några frågor eller funderingar så är det bara att skicka ett mejl till [mailto:webmaster@f.kth.se].
 
 ==Installation==
 Installationsguiden är skriven för dig som kör ett linux-baserat operativsystem.
