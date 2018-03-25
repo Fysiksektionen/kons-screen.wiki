@@ -1,6 +1,6 @@
 This code is developed by F.dev to run the screen in Konsulatet.
 It's written to be implemented on a Raspberry pi with back-end support from our server.
-If you have any questions please feel free to contact our administrator at [[webmaster@f.kth.se]]
+If you have any questions please feel free to contact our administrator at [mailto:webmaster@f.kth.se]
 
 ==Installation==
 The installation guide is written for you who runs a linux based operating system.
