@@ -1,0 +1,20 @@
+<code>setup.sh</code> installs the app in the same folder it lies in. It installs the dependencies and initiates environments needed to run.
+
+
+==Requirements==
+Before you can execute the software you need to have <code>node</code> or <code>nodejs</code> as well as <code>python</code> or <code>python3</code> installed for the setup to be successful.
+
+Download [https://nodejs.org/en/download/ nodejs] and follow the instructions prior to installing the software.
+
+==Error messages==
+There are multiple error messages that the setup can generate. Here are the most common ones and solutions to them
+{| class="wikitable"
+!Error message
+!Description
+|-
+|<source lang="shell">Error: Could not find any installation of node/nodejs</source><br/><source lang="shell">Setup was unsuccessful</source>
+|You don't have an installation of <code>node</code> or <code>nodejs</code> in your system.
+|-
+|<source lang="shell">Error: Couldn't find a python installation of version 3+ (inspected python and python3).</source><br/><source lang="shell">Setup was unsuccessful</source>
+|You don't have an installation of <code>python</code> or <code>python3</code> on your system.
+|}
