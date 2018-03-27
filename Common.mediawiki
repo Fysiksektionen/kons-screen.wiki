@@ -1,0 +1,23 @@
+This describes the folder <code>common</code> located at <code>~/kons-screen/API/</code>
+
+It contains five programs which are describes bellow.
+
+{|
+!Name
+!Description
+|-
+|<code>configs.py</code>
+|Defines three global variables required by the fetching programs in <code>~/kons-screen/API/</code>
+|-
+|<code>guarantee_content.py</code>
+|Checks the fetched data  for missing content.
+|-
+|<code>paths.py</code>
+|Contains necessary paths within the program.
+|-
+|<code>requester.py</code>
+|Attempts to connect to other servers to download data.
+|-
+|<code>writer</code>
+|Writes data to a <code>.json</code> file
+|}
