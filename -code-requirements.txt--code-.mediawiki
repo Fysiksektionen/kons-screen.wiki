@@ -1,0 +1,1 @@
+The back-end require some modules to function properly and those are listed in <code>requirements.txt</code>.
