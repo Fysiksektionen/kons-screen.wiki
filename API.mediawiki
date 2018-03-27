@@ -1,0 +1,19 @@
+The code is devided into two parts, the front-end and the back-end.The folder API contains all supportive components for 
+<code>app.py</code> which runs the back-end.
+
+In this folder we find the folders common and db(database) as well as the following programs.
+
+These programs fetches data from chapter sources and repackages it as  <code>.json</code> files.
+{|
+!Name
+!Source
+|-
+|<code>Calendar.py</code> 
+|Google calendar: Fysiksektionen
+|-
+|<code>Facebook.py</code>
+|Facebook page: Fysiksektionen
+|-
+|<code>Instagram.py</code>
+|Instagram: Fysiksektionen
+|}
