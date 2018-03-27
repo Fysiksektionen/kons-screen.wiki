@@ -1,9 +1,9 @@
 The code is devided into two parts, the front-end and the back-end.The folder API contains all supportive components for 
 <code>app.py</code> which runs the back-end.
 
-In this folder we find the folders common and db(database) as well as the following programs.
+In this folder we find the folders common and db(database) as well as the following programs. db contains all <code>.json</code> files that the system needs.
 
-These programs fetches data from chapter sources and repackages it as  <code>.json</code> files.
+These programs fetches data from chapter sources and repackages it as  <code>.json</code> files stored in the folder db.
 {|
 !Name
 !Source
